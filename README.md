@@ -25,3 +25,13 @@ This repository contains the embedded firmware developed for my Master's thesis 
 - **Language / Framework:** Embedded C++ (`Arduino.h` / ESP32 LEDC peripheral API)
 - **Microcontroller:** ESP32
 - **Control & Signal Processing:** Closed-Loop PID with Anti-Windup, Moving Average Digital Filtering, PWM Actuation, UART Serial Telemetry
+
+## Experimental Validation Results
+Evaluated in laboratory closed-loop step-response benchmarks (SMC PFMV505-1 MEMS flow sensor, SMC PVQ13 proportional valve, Thomas 20020307 micro-pump, LabVIEW & Keithley 2612 acquisition):
+
+- **Calibration Accuracy (Max Deviation):** `< 0.6%`
+- **Rise Time ($t_r$):** `120 ms`
+- **Settling Time ($t_s$):** `310 ms`
+- **Maximum Overshoot:** `4.2%`
+- **Repeatability ($\sigma$):** `± 0.85 mL/min`
+
