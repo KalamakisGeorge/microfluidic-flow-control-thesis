@@ -1,7 +1,7 @@
 # Microfluidic Flow Control Device via Additive Manufacturing & 3D Printing
 
 **MSc Thesis — Department of Electrical & Electronic Engineering, University of West Attica (Athens, Greece)**  
-**Author:** [George Kalamakis](https://https://www.linkedin.com/in/george-kalamakis/)
+**Author:** [George Kalamakis](https://www.linkedin.com/in/george-kalamakis/)
 
 ## Overview
 This repository contains the embedded firmware developed for my Master's thesis on closed-loop microfluidic flow regulation in 3D-printed microfluidic channels. The firmware runs on an **ESP32** microcontroller (Arduino framework) and implements real-time sensor filtering, voltage divider scaling, anti-windup **PID control**, **PWM proportional valve actuation**, and high-speed CSV serial telemetry.
